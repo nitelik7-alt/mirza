@@ -1,0 +1,6 @@
+{
+  "name": "Şanlıurfaspor Kulübü — Resmi Dijital Portal",
+  "description": "1969'dan sonsuza: Şanlıurfaspor Kulübü'nün resmi web sitesi. A Takım kadrosu, Nesine 2. Lig Beyaz Grup puan durumu, kulüp haberleri, Forza Güneyliler, UrfaStore ve kulüp tarihi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
